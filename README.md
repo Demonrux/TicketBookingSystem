@@ -4,12 +4,8 @@
 # Описание проекта
 Система позволяет управлять данными о выставках, посетителях и проданных билетах. Реализованы все базовые CRUD-операции, а также аналитические запросы для получения статистики. Приложение использует паттерн Facade для упрощения взаимодействия с базой данных и предоставляет удобный консольный интерфейс.
 
-## Диаграмма классов 
-<img width="883" height="667" alt="dot_inline_dotgraph_1" src="https://github.com/user-attachments/assets/cad8f18c-cf8b-4f1c-86f9-d45419c5c88c" />
-
-## Цикл работы
-<img width="1032" height="401" alt="dot_inline_dotgraph_2" src="https://github.com/user-attachments/assets/80ce3809-45a2-401c-a027-65a5b8d5ab94" />
-
+## Диаграмма проекта
+<img width="1880" height="2120" alt="ticket-booking-architecture" src="https://github.com/user-attachments/assets/6d5a5dd6-2e53-4bda-a681-1ead12e44b81" />
 
 ## Архитектура проекта
 ```text
